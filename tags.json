@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "vulturez",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["eq", "parametric-eq", "filter", "overdrive", "boost", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "equalizer", "filter", "distortion"],
+  "vst3": "Fx|EQ"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Vulturez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Vltz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "VULTUREZ",
+  "knobs": [
+    { "parameter": 2, "label": "Freq" },
+    { "parameter": 4, "label": "Mids" },
+    { "parameter": 5, "label": "LPF" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "Gain" },
+    { "parameter": 3, "label": "Bass" },
+    { "parameter": 9, "label": "Drive" }
+  ],
+  "file32": "VST/vulturez-arm32.so",
+  "file64": "VST/vulturez-arm64.so",
+  "description": "Analog-style EQ / preamp / filter in the style of a well-known all-in-one guitar pedal: BASS shelf with three ranges, GAIN up to +20 dB with power-rail break-up, a switchable overdrive, a parametric MIDS peak with a sweepable FREQ and three widths, a low-pass with three characters, VOLUME, ramping / bounce on any knob, all 16 dip switches and two preset slots. Plus our own ramp time, drive tone, stereo spread, MPC tempo sync and a BENT page of circuit bends. Knobs sit on the pedal's 0..127 positions.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
