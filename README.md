@@ -1,5 +1,7 @@
 # Vulturez
 
+![Vulturez](docs/screenshots/vulturez.png)
+
 Analog-style EQ / preamp / filter effect for Akai MPC standalones, modelled on the Chase Bliss Condor. GreasyCratez, version 0.1.2, uid `Vltz`.
 
 **Status:** 0.1.2 (2026-12-12): picking a preset now moves the on-screen knobs. Earlier, 0.1.1 (2026-12-10). Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10. `python tools/build_all.py` is clean (validator 0 errors / 0 warnings, host_sim PASS, DSP tests pass) and the Knob FX check has 0 errors. This version is a skin change: the status LEDs glow when on and stay dark when off (`tools/led_glow.py`).
