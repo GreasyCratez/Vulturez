@@ -60,3 +60,12 @@ Neutral response flat to 0.00 dB from 40 Hz to 15 kHz, 13 samples latency. GAIN 
 ## Not done / doubtful
 
 Not heard on hardware, CPU not measured on an MPC, no hardware Knob FX check. The face_compare loop ran four rounds.
+
+## 3D face 0.2.0 (2026-12-22)
+
+PEDAL and HIDDEN are one baked Blender picture (`tools/chassis/`), made by `tools/face3d.py` with the family kit
+`tools/stomp3d/`. Positions are the old page's, nudged by up to about 16 px so nothing hides behind a knob; print is 17.5 px
+or more. The bird is `tools/vulture.py`: the hand-corrected outline kept, with room above
+it (its highest finger feathers were cut off before) and every feather drawn inside it. (RAMP) stands beside GAIN, on one line. The kit's LEDs glow by themselves, so `led_glow.py` is no longer
+run by `build_all.py`. To change the face: edit `face3d.py`, then `python tools/stomp3d/bake.py --check`, `bake.py`, `check.py`,
+`build_all.py`.
